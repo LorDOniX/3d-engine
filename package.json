@@ -9,7 +9,11 @@
     "typecheck": "tsc --noEmit",
     "lint": "oxlint",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "upload": "npm run build && wedos-upload"
+  },
+  "wedosUpload": {
+    "remote": "/www/subdom/app/3d-engine/"
   },
   "license": "ISC",
   "devDependencies": {
@@ -24,7 +28,8 @@
     "vitest": "^5.0.5",
     "webpack": "^5.112.0",
     "webpack-cli": "^7.2.3",
-    "webpack-dev-server": "^6.1.0"
+    "webpack-dev-server": "^6.1.0",
+    "wedos-upload": "github:LorDOniX/wedos-upload"
   },
   "type": "module",
   "allowScripts": {
